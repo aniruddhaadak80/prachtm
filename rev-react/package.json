@@ -18,6 +18,10 @@
     "eject": "react-scripts eject"
   },
   "overrides": {
+    "cross-spawn": "^7.1.2",
+    "websocket-driver": "^0.8.3",
+    "http-proxy-middleware": "^2.0.12",
+    "terser": "^5.51.4",
     "@svgr/webpack": "6.5.1",
     "argparse": "2.0.1",
     "bfj": "9.1.4",
